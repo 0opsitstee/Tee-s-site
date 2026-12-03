@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body id="beginning">
+
+    <br>
+    <div class="card">
+        <p> <strong>NAME:</strong> ABDUL OLUWATOYIN JEDIDIAH OLUWASIJIBOMI </p>
+        <p> <strong>DEPARTMENT:</strong> SOFTWARE ENGINEERING GROUP A</p>
+        <p><strong>MATRIC NO.:</strong> 26/0327</p>
+        <p><strong>COURSE:</strong> BU-COS 107</p>
+    </div>
+    
+    <br>
+    <h1>HTML FUNDAMENTALS</h1>
+
+    <p>
+        Welcome to COSC 107 group project covering lists, internal links, forms, tables, semantic tags and HTML characters.
+    </p>
+    <p>
+        By Software Engineering Group A—COSC107 Group 1
+    </p>
+
+    <h2>TABLE OF CONTENTS</h2>
+    <ol type="i">
+        <li><a href="#lists">.....Lists</a></li>
+        <li><a href="#internal-linking">.....Internal linking</a></li>
+        <li><a href="#forms">.....Forms</a></li>
+        <li><a href="#tables">.....Tables</a></li>
+        <li><a href="#semantic-tags">.....Semantic Tags</a></li>
+        <li><a href="#html-characters">.....HTML Characters</a></li>
+        <li><a href="#media">.....Audio and Video</a></li>
+    </ol>
+
+    <h1 id="lists">1. Ordered and Unordered List</h1>
+    <h3>Unordered list (ul)</h3>
+    <p>This type of list is used when the order of the items being listed or presented does not matter or is not relevant. The items are quantified with the use of bullets.</p>
+    <p>For instace:</p>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JAVASCRIPT</li>
+    </ul>
+
+    <p>The code for the above unordered list is as written below;</p>
+    <div> 
+        &lt;ul&gt;
+        <br>
+            &lt;li&gt;HTML&lt;li&gt;
+            <br>
+            &lt;li&gt;CSS&lt;li&gt;
+            <br>
+            &lt;li&gt;JAVASCRIPT&lt;li&gt;
+        <br>
+        &lt;ul&gt;
+    </div>
+
+    <h3>Unordered list Attributes</h3>
+    <p>The type of bullet used for ordered list can be changed. Usually this is done with the use of CSS but it can be done as well in HTML by using the attribute "style".<br>
+        For instance, if we wanted to change the bullet style of the code above to circles, the code would be written so;
+    </p>
+    <div>
+      &lt;ul style="list-style: circle;"&gt;
+      <br>
+        &lt;li&gt;HTML &lt;li&gt;
+        <br>
+        &lt;li&gt;CSS&lt;li&gt;
+        <br>
+        &lt;li&gt;JAVASCRIPT&lt;li&gt;
+        <br>
+    &lt;ul&gt;  
+    </div>
+
+    <h3>Ordered list (ol)</h3>
+    <p>This type of list is used when the order in which the items are quantified, is of relevance. This type of list is mostly used for steps. 
+        The items are usually quantified using numbers but that can be changed with the use of attributes. </p>
+    <p>For instace:</p>
+    <ol>
+        <li>Open a text editor</li>
+        <li>Write the HTML code</li>
+        <li>Save the file as index.html</li>
+        <li>Open it in a browser</li>
+    </ol>
+
+    <p>The code for the above ordered list is as written below;</p>
+        <div>
+        &lt;ol &gt;
+        <br>
+            &lt;li&gt;Open a text editor &lt;li&gt;
+            <br>
+            &lt;li&gt;Write the HTML code&lt;li&gt;
+            <br>
+            &lt;li&gt;Save the file as index.html&lt;li&gt;
+            <br>
+            &lt;li&gt;Open it in a browser&lt;li&gt;
+            <br>
+        &lt;ol&gt;  
+        </div>
+
+    <h3>Ordered list Attributes</h3>
+    <p>There are two attributes that work with ordered lists.
+        <ol>
+            <li>"Type" which is used to change the marker i.e numbers, roman numerals, alphabets (lower case and uppercase) </p></li>
+            <li>"Start" which is used to change what order it starts counting from </p></li>
+        </ol>
+
+     <p>For instance, if we wanted to change the marker and order of the ordered list provided above, the code would be written as; </p>
+     <div>
+         &lt;ol type="I" start="III"&gt;
+            <br>
+            &lt;li&gt;Open a text editor &lt;li&gt;
+            <br>
+            &lt;li&gt;Write the HTML code&lt;li&gt;
+            <br>
+            &lt;li&gt;Open it in a browser&lt;li&gt;
+            <br>
+        &lt;ol&gt;  
+     </div>
+
+     <p>The result would look like so;</p>
+     <ol type="I" start="III"&gt;>
+            <li>Open a text editor</li>
+            <br>
+            <li>Write the HTML code</li>
+            <br>
+            <li>Open it in a browser</li>
+            <br>
+        </ol>
+
+        <h3>Nested list</h3>
+        <p>This refers to a list inserted inside another list. It is mostly used to emphasize hierachy. An ordered list can be nested into an ordered list, an unordered list can also be nested into an unordered list. Ordered lists can also be nested into unordered lists and vice versa. </p>
+        <p>For instance;</p>
+        <ul>
+            <li>Frontend developent
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </li>
+
+            <li>Backend development
+                <ul>
+                    <li>Node.js</li>
+                    <li>Databases</li>
+                </ul>
+            </li>
+        </ul>
+
+        <p>The correct format/template for a nested list is written below;</p>
+        &lt;ul&gt;
+        <br>
+           &lt;li&gt; Frontend development
+           <br>
+                &lt;ul&gt; 
+                <br>
+                    &lt;li&gt;HTML&lt;li&gt;
+                    <br>
+                    &lt;li&gt;CSS 2&lt;li&gt;
+                    <br>
+                &lt;ul&gt;
+                <br>
+           &lt;li&gt;
+           <br>
+        &lt;ul&gt;
+
+        <h3>Description list</h3>
+        <p>This is a type of list used to show a term and its meaning.</p>
+        <p>For instance;</p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>This is fully known as "HyperText Markup Language".</dd>
+
+            <dt>CSS</dt>
+            <dd>This is fully known as "Cascading Style Sheets".</dd>
+        </dl>
+
+        <p>The code for the ecription list above is as written below;</p>
+        &lt;dl&gt;
+        <br>
+            &lt;dt&gt;HTML&lt;dt&gt;
+            <br>
+            &lt;dd&gt;This is fully known as "HyperText Markup Language".&lt;dd&gt;
+            <br>
+
+            &lt;dt&gt;CSS&lt;dt&gt;
+            <br>
+            &lt;dd&gt;This is fully known as "Cascading Style Sheets".&lt;dd&gt;
+            <br>
+        &lt;dl&gt;
+
+        <h1 id="internal-linking">2. Internal Linking</h1>
+        <p>Internal linking refers to the act of connecting one part of a webpage to another part of the same page</p>
+        <h3>TYPES OF INTERNAL LINKING</h3>
+                <dl>
+                    <dt>• Linking to a section on the same page</dt>
+                    <dd>Step 1: Give the target an id</dd>
+                    <dd>Step 2: Give the element you want to refer you to another section when it's clicked on, the "&lt;a href=""&gt;&lt;a&gt;" tag and give the href the same value as the id of the target, but give it a prefix of "#"</dd>
+                </dl>
+
+                <p>For instance;</p>
+                <span>Link 1—</span>
+                <span>
+                    <a href="#lists" class="link-btn">Link to Ordered and Unordered Lists Section</a>
+                </span>
+
+                <dl>
+                    <dt>• Linking to another page in the same website</dt>
+                    <dt>Instructions</dt>
+                    <dd>Give the element you want to refer to another section when it's clicked on the "&lt;a href=""&gt;&lt;a&gt;" and give the <strong>href</strong> the name of the other page as the value. </dd>
+                </dl>
+
+                <p>For instance;</p>
+                <span>Link 2—</span>
+                <span><a href="page2.html" class="link-btn">Link to Page 2</a></span>
+
+                    <p>Link to a specific section on another website</p>
+                    <p>For instance;</p>
+                        <span>Link 3—</span>
+                        <span><a href="page2.html" class="link-btn">Link to Introduction in Page 2</a></span>
+
+                    <p><a href="#beginning" class="link-btn">Back to the Top</a></p>
+
+            <hr>
+            
+            <h1 id="forms">3. HTML Forms</h1>
+            <p>A form collects information from the user and sends it to a server.</p>
+
+            <div>
+                <h3>Personal Information</h3>
+
+                <label for="name">Full name:</label>
+                <input type="text" placeholder="Enter your full name">
+
+                <br> <br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" placeholder="johndoe@gmail.com">
+
+                <br> <br>
+                <label for="password">Password</label>
+                <input type="password">
+
+                <br> <br>
+                <label for="age">Age (+16 only) </label>
+                <input type="number" min="16" max="100">
+
+                <br> <br>
+                <label for="date">Date of Birth</label>
+                <input type="date">
+
+                <h3>Choices</h3>
+
+                <label for="gender">Gender (using radio buttons)</label>
+                <br>
+                <input type="radio" name="male"> Male
+                <input type="radio" name="female"> Female
+
+                <br> <br>
+                <label for="interests">Interests (using checkboxes)</label>
+                <br>
+                <input type="checkbox">Web development
+                <input type="checkbox"> Mobile Apps
+                <input type="checkbox"> Artificial Intelligence
+
+                <br> <br>
+                <label for="level">Level:</label>
+                <select name="level" id="level">
+                    <option value="100lvl">100 Level</option>
+                    <option value="200lvl">200 Level</option>
+                    <option value="300lvl">300 Level</option>
+                    <option value="400lvl">400 Level</option>
+                    <option value="500lvl">500 Level</option>
+                    <option value="600lvl">600 Level</option>
+                </select>
+
+                <h3>Feedback</h3>
+
+                <label for="message">Your Feedback:</label>
+                <br>
+                <textarea name="message" id=""></textarea>
+
+                <br> <br>
+                <div class="buttons">
+                    <input type="button" value="Submit with input tag">
+                    <button type="button">Submit with button tag</button>
+                    <button type="reset">Reset</button>
+                </div>
+
+            </div>
+            <hr>
+
+            <h1 id="tables">4. HTML Table</h1>
+            <p>A table displays data in rows and columns.</p>
+
+            <p>For instance;</p>
+            <table border="1">
+                <caption>Memebers of COSC Group 1 - Software Engineering Group A</caption>
+                <thead>
+                <tr>
+                    <th>S/N</th>
+                    <th>NAME</th>
+                    <th>MATRIC NUMBER</th>
+                    <th>DEPARTMENT</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Abdulsalam Lanre</td>
+                    <td>25/1514</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Achazie Obianuju Nicole-Mary</td>
+                    <td>26/1627</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Achara Chiziterem Zimuzo Ngozichukwu</td>
+                    <td>26/0061</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Abajingin Donnie Ayomide</td>
+                    <td>26/1889</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Abidakun ayomipo jesufemi</td>
+                    <td>26/0251</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Aburimhe Goodness Onosekhoghene</td>
+                    <td>26/0994</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Abiola Ezekiel Christian</td>
+                    <td>26/0718</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Abdul Oluwatoyin Jedidiah Oluwasijibomi</td>
+                    <td>26/0327</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>ABAYOMI OLUWABUKUNMI</td>
+                    <td>26/0650</td>
+                    <td>Software Engineering - Group A</td>
+                </tr>
+                </tbody>
+                <tfoot>
+                <tr>
+                    <td colspan="1">Total Members</td>
+                <td>9</td>
+                </tr>
+                </tfoot>
+      </table>
+
+      <h3>Table with colspan and rowspan</h3>
+      <table border="1">
+        <tr>
+          <th rowspan="2">Day</th>
+          <th colspan="2">Lectures</th>
+        </tr>
+        <tr>
+          <th>Morning</th>
+          <th>Afternoon</th>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>COSC 107</td>
+          <td>STA 111</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>PHY 101</td>
+          <td>Free</td>
+        </tr>
+      </table>
+      <hr>
+
+      <h1 id="semantic-tags">5. Semantic Tags</h1>
+      <p>Semantic tags describe the meaning of the content they hold, unlike div and span which tell the browser and developers nothing. They help search engines, screen readers and other developers understand the pa</p>
+
+        <table border="1">
+        <thead>
+          <tr>
+            <th>Tag</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>&lt;header&gt;</td><td>Top of a page or section: title, logo, intro</td></tr>
+          <tr><td>&lt;nav&gt;</td><td>A group of navigation links</td></tr>
+          <tr><td>&lt;main&gt;</td><td>The main content of the page (only one per page)</td></tr>
+          <tr><td>&lt;section&gt;</td><td>A themed group of related content, usually with a heading</td></tr>
+          <tr><td>&lt;article&gt;</td><td>Self-contained content that makes sense on its own, like a blog post</td></tr>
+          <tr><td>&lt;aside&gt;</td><td>Side content related to the main content</td></tr>
+          <tr><td>&lt;figure&gt; and &lt;figcaption&gt;</td><td>An image, diagram or code block with its caption</td></tr>
+          <tr><td>&lt;footer&gt;</td><td>Bottom of a page or section: copyright, contacts</td></tr>
+          <tr><td>&lt;time&gt;</td><td>A date or time that machines can read</td></tr>
+          <tr><td>&lt;mark&gt;</td><td>Highlighted text</td></tr>
+        </tbody>
+      </table>
+
+      <article>
+        <h3>Example article</h3>
+        <p>Published on <time datetime="2026-11-30">30 November 2026</time></p>
+        <p>This is a <mark>self-contained</mark> piece of content that could be shared alone.</p>
+      </article>
+
+      <figure>
+        <pre>&it;header&gt;...&lt;/header&gt;
+&lt;main&gt;...&lt;/main&gt;
+&lt;footer&gt;...&lt;/footer&gt;</pre>
+        <figcaption>Figure 1: The basic semantic layout of a page</figcaption>
+      </figure>
+    </section>
+    <hr>
+
+    <h1 id="html-characters">HTML Characters (Entities)</h1>
+    <p>Some characters are reserved by HTML, and others are not on the keyboard. We write them as entities. An entity starts with & and ends with ; and can use a name (&copy;) or a number (&#169;).</p>
+
+    <table border="1">
+        <thead>
+          <tr>
+            <th>Result</th>
+            <th>Description</th>
+            <th>Entity name</th>
+            <th>Entity number</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>&lt;</td><td>Less than</td><td>&amp;lt;</td><td>&amp;#60;</td></tr>
+          <tr><td>&gt;</td><td>Greater than</td><td>&amp;gt;</td><td>&amp;#62;</td></tr>
+          <tr><td>&amp;</td><td>Ampersand</td><td>&amp;amp;</td><td>&amp;#38;</td></tr>
+          <tr><td>&quot;</td><td>Double quote</td><td>&amp;quot;</td><td>&amp;#34;</td></tr>
+          <tr><td>&copy;</td><td>Copyright</td><td>&amp;copy;</td><td>&amp;#169;</td></tr>
+          <tr><td>&reg;</td><td>Registered trademark</td><td>&amp;reg;</td><td>&amp;#174;</td></tr>
+          <tr><td>&trade;</td><td>Trademark</td><td>&amp;trade;</td><td>&amp;#8482;</td></tr>
+          <tr><td>&euro;</td><td>Euro</td><td>&amp;euro;</td><td>&amp;#8364;</td></tr>
+          <tr><td>&pound;</td><td>Pound</td><td>&amp;pound;</td><td>&amp;#163;</td></tr>
+          <tr><td>&#8358;</td><td>Naira</td><td>(none)</td><td>&amp;#8358;</td></tr>
+          <tr><td>&deg;</td><td>Degree</td><td>&amp;deg;</td><td>&amp;#176;</td></tr>
+          <tr><td>&times;</td><td>Multiplication</td><td>&amp;times;</td><td>&amp;#215;</td></tr>
+          <tr><td>&divide;</td><td>Division</td><td>&amp;divide;</td><td>&amp;#247;</td></tr>
+          <tr><td>&hearts;</td><td>Heart</td><td>&amp;hearts;</td><td>&amp;#9829;</td></tr>
+          <tr><td>&rarr;</td><td>Right arrow</td><td>&amp;rarr;</td><td>&amp;#8594;</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Other forms of representation</h3>
+      <ul>
+        <li>Entity name: &amp;copy; gives &copy;</li>
+        <li>Decimal entity number: &amp;#169; gives &#169;</li>
+        <li>Hexadecimal entity number: &amp;#xA9; gives &#xA9;</li>
+        <li>Emoji work too when the page uses UTF-8: &#128512;</li>
+      </ul>
+
+      <h3>Why show code on a page?</h3>
+      <p>To display a tag like &lt;h1&gt; as text instead of having the browser read it as a tag, write &amp;lt;h1&amp;gt;.</p>
+    </section>
+
+    <br> <br>
+    <h1 id="media">Media</h1>
+    
+    <p>Audio—SZA - Shirt (DCB Rework)</p>
+    <audio controls>
+        Your browser does not support the audio
+        <source src="SZA - Shirt (DCB Rework).mp3" type="audio/mp3">
+    </audio>
+
+    <br> <br>
+    <video src="Video from Tee🐆꩜｡.mp4" controls></video>
+        
+    <footer>
+    <p>&copy; 2026 COSC 107 Group Project. All rights reserved.</p>
+    <p><a href="#beginning">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
